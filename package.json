@@ -1,0 +1,59 @@
+{
+	"name": "my-fitness-app",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "run-p dev:*",
+		"dev:vite": "vite",
+		"dev:workers": "wrangler dev --local --port 8787",
+		"build": "run-p type-check \"build-only {@}\" --",
+		"build-only": "vite build",
+		"preview": "npm run build && wrangler dev",
+		"type-check": "vue-tsc --build",
+		"test": "vitest",
+		"test:run": "vitest run",
+		"test:ui": "vitest --ui",
+		"test:coverage": "vitest run --coverage",
+		"deploy": "npm run build && wrangler deploy",
+		"cf-typegen": "wrangler types",
+		"db:migrate": "wrangler d1 migrations apply fitness-db-deploy-test",
+		"db:migrate:local": "wrangler d1 migrations apply fitness-db-deploy-test --local",
+		"db:studio": "wrangler d1 studio fitness-db-deploy-test"
+	},
+	"dependencies": {
+		"@vueuse/core": "^14.2.0",
+		"date-fns": "^4.1.0",
+		"lodash-es": "^4.17.23",
+		"lunar-javascript": "^1.7.7",
+		"pinia": "^3.0.4",
+		"vue": "^3.5.27",
+		"vue-router": "^4.6.4"
+	},
+	"devDependencies": {
+		"@cloudflare/vite-plugin": "^1.23.0",
+		"@pinia/testing": "^1.0.3",
+		"@tailwindcss/postcss": "^4.1.18",
+		"@tailwindcss/vite": "^4.1.18",
+		"@tsconfig/node24": "^24.0.4",
+		"@types/node": "^24.10.9",
+		"@vitejs/plugin-vue": "^6.0.3",
+		"@vitest/coverage-v8": "^4.0.18",
+		"@vue/test-utils": "^2.4.6",
+		"@vue/tsconfig": "^0.8.1",
+		"autoprefixer": "^10.4.24",
+		"happy-dom": "^20.5.0",
+		"npm-run-all2": "^8.0.4",
+		"postcss": "^8.5.6",
+		"tailwindcss": "^4.1.18",
+		"typescript": "~5.9.3",
+		"vite": "^7.3.1",
+		"vite-plugin-vue-devtools": "^8.0.5",
+		"vitest": "^4.0.18",
+		"vue-tsc": "^3.2.4",
+		"wrangler": "^4.62.0"
+	},
+	"engines": {
+		"node": "^20.19.0 || >=22.12.0"
+	}
+}

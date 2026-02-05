@@ -1,0 +1,94 @@
+/**
+ * Wrangler 配置文件模板
+ * 
+ * 使用说明：
+ * 1. 复制此文件为 wrangler.jsonc
+ * 2. 填入你的 database_id 和 kv namespace id
+ * 3. 修改 ADMIN_PASSWORD 为强密码
+ * 
+ * ⚠️ 重要提醒：
+ * - Wrangler 创建资源后可能会自动追加配置到文件末尾
+ * - 请删除自动追加的重复配置块，只保留本模板中的配置结构
+ * - binding 名称必须保持为 "DB" 和 "SESSIONS"（代码中硬编码使用这些名称）
+ * - 不要使用 Wrangler 自动生成的带后缀的 binding 名称（如 "SESSIONS_xxx"）
+ * - 不要删除 migrations_dir 字段，否则数据库表无法初始化
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	
+	// Worker 名称（部署后的子域名）
+	"name": "my-fitness-app",
+	
+	// Workers 运行时兼容日期
+	"compatibility_date": "2026-01-31",
+	
+	// Worker 入口文件
+	"main": "server/index.ts",
+	
+	// 静态资源配置
+	"assets": {
+		// SPA 模式：所有未匹配的路由返回 index.html
+		"not_found_handling": "single-page-application"
+	},
+	
+	// 可观测性配置（启用监控和日志）
+	"observability": {
+		"enabled": true
+	},
+	
+	// 环境变量
+	"vars": {
+		// ⚠️ 重要：修改为强密码！
+		// 生产环境建议使用 Secret: npx wrangler secret put ADMIN_PASSWORD
+		"ADMIN_PASSWORD": "请修改为你的强密码"
+	},
+	
+	// D1 数据库绑定
+	// ⚠️ binding 必须为 "DB"，migrations_dir 必须保留
+	"d1_databases": [
+		{
+			// 代码中的绑定名称 - 不要修改！
+			"binding": "DB",
+			
+			// 数据库名称
+			"database_name": "fitness-db",
+			
+			// 数据库 ID（从 wrangler d1 create 命令获取）
+			// 运行: npx wrangler d1 create fitness-db
+			// ⚠️ 只复制返回的 ID，手动填入此处
+			"database_id": "your-database-id-here",
+			
+			// 迁移文件目录 - 不要删除！数据库初始化依赖此配置
+			"migrations_dir": "server/db/migrations"
+		}
+	],
+	
+	// KV 命名空间绑定（用于存储会话）
+	// ⚠️ binding 必须为 "SESSIONS"
+	"kv_namespaces": [
+		{
+			// 代码中的绑定名称 - 不要修改！
+			"binding": "SESSIONS",
+			
+			// KV 命名空间 ID（从 wrangler kv namespace create 命令获取）
+			// 运行: npx wrangler kv namespace create SESSIONS
+			// ⚠️ 只复制返回的 ID，手动填入此处
+			"id": "your-kv-namespace-id-here"
+		}
+	]
+	
+	// 可选配置：
+	
+	// 自定义域名
+	// "routes": [
+	// 	{
+	// 		"pattern": "your-domain.com",
+	// 		"zone_name": "your-domain.com"
+	// 	}
+	// ],
+	
+	// Workers 限制
+	// "limits": {
+	// 	"cpu_ms": 50
+	// }
+}
