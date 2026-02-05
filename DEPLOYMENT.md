@@ -522,7 +522,7 @@ npm run deploy  # 使用 wrangler.jsonc
 
 ## 🆘 获取帮助
 
-- [GitHub Issues](https://github.com/yourusername/my-fitness-app/issues)
+- [GitHub Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues)
 - [Cloudflare Community](https://community.cloudflare.com/)
 - [Cloudflare Discord](https://discord.gg/cloudflaredev)
 

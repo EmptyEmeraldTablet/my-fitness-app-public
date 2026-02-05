@@ -114,7 +114,7 @@ git push origin main
 在 README.md 中添加状态徽章：
 
 ```markdown
-[![Deploy](https://github.com/yourusername/my-fitness-app/actions/workflows/deploy.yml/badge.svg)](https://github.com/yourusername/my-fitness-app/actions/workflows/deploy.yml)
+[![Deploy](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/actions/workflows/deploy.yml/badge.svg)](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/actions/workflows/deploy.yml)
 ```
 
 ## 🔍 故障排查

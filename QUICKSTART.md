@@ -16,7 +16,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/my-fitness-app.git
+git clone https://github.com/EmptyEmeraldTablet/my-fitness-app-public.git
 cd my-fitness-app
 
 # 安装依赖
@@ -295,12 +295,12 @@ A: 可以！在 Cloudflare Dashboard 中配置自定义域名。
 - 📖 阅读 [完整文档](README.md)
 - 🚀 查看 [部署指南](DEPLOYMENT.md)
 - 🤝 了解 [贡献指南](CONTRIBUTING.md)
-- 💬 加入 [讨论区](https://github.com/yourusername/my-fitness-app/discussions)
+- 💬 加入 [讨论区](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions)
 
 ## 🆘 需要帮助？
 
-- 💬 [GitHub Discussions](https://github.com/yourusername/my-fitness-app/discussions) - 提问和讨论
-- 🐛 [GitHub Issues](https://github.com/yourusername/my-fitness-app/issues) - 报告 Bug
+- 💬 [GitHub Discussions](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions) - 提问和讨论
+- 🐛 [GitHub Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues) - 报告 Bug
 - 📧 Email: your-email@example.com
 
 ## ⭐ 支持项目

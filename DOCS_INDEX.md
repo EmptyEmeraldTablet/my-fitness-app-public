@@ -191,9 +191,9 @@
 
 ### 社区资源
 
-- [GitHub Repository](https://github.com/yourusername/my-fitness-app)
-- [GitHub Issues](https://github.com/yourusername/my-fitness-app/issues)
-- [GitHub Discussions](https://github.com/yourusername/my-fitness-app/discussions)
+- [GitHub Repository](https://github.com/EmptyEmeraldTablet/my-fitness-app-public)
+- [GitHub Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues)
+- [GitHub Discussions](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions)
 
 ## ❓ 常见问题
 
@@ -337,8 +337,8 @@ npm run deploy
 
 1. **查看文档** - 先查找相关文档
 2. **搜索 Issues** - 看是否有类似问题
-3. **提问讨论** - 在 [Discussions](https://github.com/yourusername/my-fitness-app/discussions) 提问
-4. **报告 Bug** - 在 [Issues](https://github.com/yourusername/my-fitness-app/issues) 提交
+3. **提问讨论** - 在 [Discussions](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions) 提问
+4. **报告 Bug** - 在 [Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues) 提交
 
 ### 联系方式
 
@@ -364,6 +364,6 @@ npm run deploy
 
 如发现文档错误或有改进建议，欢迎提交 PR！
 
-[返回首页](README.md) · [快速开始](QUICKSTART.md) · [GitHub](https://github.com/yourusername/my-fitness-app)
+[返回首页](README.md) · [快速开始](QUICKSTART.md) · [GitHub](https://github.com/EmptyEmeraldTablet/my-fitness-app-public)
 
 </div>

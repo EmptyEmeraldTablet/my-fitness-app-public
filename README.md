@@ -9,7 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.5-green)](https://vuejs.org/)
 
-[📚 快速开始](QUICKSTART.md) · [🚀 部署指南](DEPLOYMENT.md) · [🐛 问题反馈](https://github.com/yourusername/my-fitness-app/issues) · [💬 讨论区](https://github.com/yourusername/my-fitness-app/discussions)
+[📚 快速开始](QUICKSTART.md) · [🚀 部署指南](DEPLOYMENT.md) · [🐛 问题反馈](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues) · 
 
 </div>
 
@@ -137,7 +137,7 @@ my-fitness-app/
 1. **克隆仓库**
 
 ```bash
-git clone https://github.com/yourusername/my-fitness-app.git
+git clone https://github.com/EmptyEmeraldTablet/my-fitness-app-public.git
 cd my-fitness-app
 ```
 
@@ -576,8 +576,8 @@ npx wrangler rollback [deployment-id]
 
 ## 📮 联系方式
 
-- 问题反馈: [GitHub Issues](https://github.com/yourusername/my-fitness-app/issues)
-- 功能建议: [GitHub Discussions](https://github.com/yourusername/my-fitness-app/discussions)
+- 问题反馈: [GitHub Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues)
+- 功能建议: [GitHub Discussions](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions)
 
 ## 🗺️ 路线图
 
@@ -595,6 +595,6 @@ npx wrangler rollback [deployment-id]
 
 **如果这个项目对你有帮助，请给个 ⭐️ 支持一下！**
 
-Made with ❤️ by [Your Name](https://github.com/yourusername)
+Made with ❤️ by [Your Name](https://github.com/EmptyEmeraldTablet)
 
 </div>

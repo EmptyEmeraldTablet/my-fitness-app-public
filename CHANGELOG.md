@@ -217,9 +217,9 @@
 
 - ⭐ 在 GitHub 上 Star 本项目以获取更新通知
 - 👀 Watch 本仓库以接收新版本发布通知
-- 📢 关注 [Discussions](https://github.com/yourusername/my-fitness-app/discussions) 了解开发进展
+- 📢 关注 [Discussions](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions) 了解开发进展
 
 ---
 
-[未发布]: https://github.com/yourusername/my-fitness-app/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/yourusername/my-fitness-app/releases/tag/v1.0.0
+[未发布]: https://github.com/EmptyEmeraldTablet/my-fitness-app-public/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/EmptyEmeraldTablet/my-fitness-app-public/releases/tag/v1.0.0

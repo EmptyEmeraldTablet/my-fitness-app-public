@@ -240,8 +240,8 @@ WHERE workout_type_id IS NULL;
 ## 📞 需要帮助？
 
 如果遇到问题，请：
-1. 查看 [GitHub Issues](https://github.com/yourusername/my-fitness-app/issues)
-2. 在 [Discussions](https://github.com/yourusername/my-fitness-app/discussions) 提问
+1. 查看 [GitHub Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues)
+2. 在 [Discussions](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions) 提问
 3. 提供错误日志以便诊断
 
 ---

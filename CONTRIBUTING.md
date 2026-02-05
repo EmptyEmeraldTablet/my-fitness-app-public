@@ -8,7 +8,7 @@
 
 在提交 Bug 报告前，请：
 
-1. 检查 [现有 Issues](https://github.com/yourusername/my-fitness-app/issues) 是否已有类似问题
+1. 检查 [现有 Issues](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues) 是否已有类似问题
 2. 确认问题可以稳定复现
 3. 收集以下信息：
    - 浏览器版本
@@ -61,7 +61,7 @@
 2. **克隆你的 Fork**
    
    ```bash
-   git clone https://github.com/your-username/my-fitness-app.git
+   git clone https://github.com/EmptyEmeraldTablet/my-fitness-app-public.git
    cd my-fitness-app
    ```
 
@@ -457,8 +457,8 @@ text-muted: '#9ca3af'
 
 ## 📞 联系方式
 
-- GitHub Issues: [提交问题](https://github.com/yourusername/my-fitness-app/issues)
-- GitHub Discussions: [讨论区](https://github.com/yourusername/my-fitness-app/discussions)
+- GitHub Issues: [提交问题](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/issues)
+- GitHub Discussions: [讨论区](https://github.com/EmptyEmeraldTablet/my-fitness-app-public/discussions)
 
 ## 📜 许可证
 
