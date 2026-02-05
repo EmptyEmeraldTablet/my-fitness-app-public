@@ -62,7 +62,7 @@
    
    ```bash
    git clone https://github.com/EmptyEmeraldTablet/my-fitness-app-public.git
-   cd my-fitness-app
+   cd my-fitness-app-public
    ```
 
 3. **创建特性分支**

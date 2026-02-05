@@ -17,7 +17,7 @@
 ```bash
 # 克隆仓库
 git clone https://github.com/EmptyEmeraldTablet/my-fitness-app-public.git
-cd my-fitness-app
+cd my-fitness-app-public
 
 # 安装依赖
 npm install
