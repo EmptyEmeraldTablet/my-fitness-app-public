@@ -25,6 +25,7 @@ const now = new Date()
 const todayDate = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
 
 const form = ref({
+  id: undefined as number | undefined,
   date: todayDate,
   type: 'running' as string,
   workout_type_id: undefined as number | undefined,
@@ -49,6 +50,7 @@ const availableTypes = computed(() => {
 watch(() => props.workout, (workout) => {
   if (workout) {
     form.value = {
+      id: workout.id,
       date: workout.date,
       type: workout.type,
       workout_type_id: workout.workout_type_id,
@@ -56,6 +58,18 @@ watch(() => props.workout, (workout) => {
       intensity: workout.intensity,
       calories: workout.calories,
       notes: workout.notes || '',
+    }
+  } else {
+    // 新增模式：重置表单
+    form.value = {
+      id: undefined,
+      date: todayDate,
+      type: 'running',
+      workout_type_id: undefined,
+      duration: 30,
+      intensity: 3,
+      calories: undefined,
+      notes: '',
     }
   }
 }, { immediate: true })
@@ -79,6 +93,10 @@ function handleSubmit() {
   const submitData: any = { ...form.value }
   if (form.value.workout_type_id) {
     submitData.workout_type_id = form.value.workout_type_id
+  }
+  // 保留 id 用于编辑判断
+  if (form.value.id) {
+    submitData.id = form.value.id
   }
   emit('submit', submitData)
 }
